@@ -1,0 +1,3 @@
+admin@transport.local
+operador1@transport.local
+operador2@transport.local
